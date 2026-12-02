@@ -1,0 +1,1 @@
+import{o,a as t,ag as s}from"../modules/vue-DWpezFAF.js";import{_ as a}from"../index-CCUSXjCY.js";const r={},c={class:"slidev-layout default"};function n(e,l){return o(),t("div",c,[s(e.$slots,"default")])}const f=a(r,[["render",n]]);export{f as I};
